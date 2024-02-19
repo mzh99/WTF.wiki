@@ -11,3 +11,9 @@ Some examples:
 * Produce a list of files that have an extension of .jpg, .jpeg, .gif, .tiff, .tif that are older than 18 months.
 * Produce a list of files with attributes hidden or system and larger than 100MB
 * Collect a list of files that match filter "Img*.jpg" and produce a rename batch file using the Creation date in YYYYMMDD_HHMMSS.jpg format.
+
+**How it works:**
+During the file/folder search, each object is passed to your C# scripting code through global variables. The variables that are available:
+**FileInfo**: a FileInfo type for files.
+**FolderInfo**: a DirectoryInfo type for folders.
+**OutputSB**: a StringBuilder type object for manipulating the output file. The contents of this will be written to your output file at the end of processing.
