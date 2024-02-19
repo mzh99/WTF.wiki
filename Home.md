@@ -14,6 +14,9 @@ Some examples:
 
 **How it works:**
 During the file/folder search, each object is passed to your C# scripting code through global variables. The variables that are available:
+
 **FileInfo**: a FileInfo type for files.
+
 **FolderInfo**: a DirectoryInfo type for folders.
+
 **OutputSB**: a StringBuilder type object for manipulating the output file. The contents of this will be written to your output file at the end of processing.
