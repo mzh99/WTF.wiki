@@ -15,3 +15,5 @@ For example, to simply write the file name to the output, use:
 
 To write a folder name to output:
 `OutputSB.AppendLine(FolderInfo.FullName);`
+
+If you are satisfied with the results and want to automate the process in the future, click the "Generate Command Line" button. It will use the current input parameters and generate a correct command-line execute statement. The command-line text will be placed on the Windows clipboard so you should paste it somewhere before you forget.
